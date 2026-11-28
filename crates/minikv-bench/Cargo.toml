@@ -1,0 +1,15 @@
+[package]
+name = "minikv-bench"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Reproducible benchmarks for Mini KV Store"
+
+[[bin]]
+name = "minikv-bench"
+path = "src/main.rs"
+
+[dependencies]
+minikv-core = { path = "../minikv-core" }
+tempfile.workspace = true

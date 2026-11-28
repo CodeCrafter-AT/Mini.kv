@@ -1,0 +1,18 @@
+[package]
+name = "minikv-server"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Asynchronous Tokio NDJSON TCP server for Mini KV Store"
+
+[dependencies]
+minikv-core = { path = "../minikv-core" }
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

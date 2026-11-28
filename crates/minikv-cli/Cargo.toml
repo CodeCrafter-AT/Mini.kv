@@ -1,0 +1,23 @@
+[package]
+name = "minikv-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "CLI binary (minikv) for Mini KV Store server and offline database operations"
+
+[[bin]]
+name = "minikv"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+minikv-core = { path = "../minikv-core" }
+minikv-server = { path = "../minikv-server" }
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+uuid.workspace = true
