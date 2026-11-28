@@ -1,0 +1,18 @@
+services:
+  minikv:
+    build: .
+    ports:
+      - "127.0.0.1:6380:6380"
+    volumes:
+      - minikv_data:/var/lib/minikv/data
+    environment:
+      MINIKV_AUTH_TOKEN: ${MINIKV_AUTH_TOKEN:?set MINIKV_AUTH_TOKEN before starting remote container}
+    command:
+      - server
+      - --data
+      - /var/lib/minikv/data
+      - --bind
+      - 0.0.0.0:6380
+      - --allow-remote
+volumes:
+  minikv_data:
